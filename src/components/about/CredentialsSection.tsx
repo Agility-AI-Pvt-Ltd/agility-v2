@@ -121,7 +121,7 @@ const credentialBlocks: CredentialBlock[] = [
         id: "claude-row",
         alt: "Anthropic Claude Partner Program",
         entity: "agility",
-        src: `${ASSET}/10_claude.png`,
+        src: "/assets/ai_programmes/claude.png",
       },
     ],
   },
