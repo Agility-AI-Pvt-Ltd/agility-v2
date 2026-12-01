@@ -35,17 +35,17 @@ const credentialBlocks: CredentialBlock[] = [
     title: "INCUBATION",
     headline: "Incubated by leading institutions.",
     description:
-      "Incubated at IIF (IIIT Allahabad), SIIC (IIT Kanpur), NSRCEL (IIM Bangalore) under Women Startup Program, and IRMA ISEED Foundation.",
+      "Incubated at NSRCEL (IIM Bangalore) under Women Startup Program, SIIC (IIT Kanpur), IIF (IIIT Allahabad), and IRMA ISEED Foundation.",
     photo: `${ASSET}/photos/01_incubation.jpg`,
     photoAlt: "IIIT Allahabad campus entrance",
     photoObjectPosition: "object-[38%_center]",
     logos: [
       {
-        id: "iif-iiit-allahabad",
-        alt: "IIF, IIIT Allahabad",
+        id: "nsrcel",
+        alt: "NSRCEL, IIM Bangalore",
         entity: "lyfshilp",
-        src: `${INCUB_ASSET}/iiit-allahabad.jpeg`,
-        textLabel: "IIF, IIIT Allahabad",
+        src: `${INCUB_ASSET}/nsrcel.webp`,
+        textLabel: "NSRCEL, IIM Bangalore",
       },
       {
         id: "siic-iit-kanpur",
@@ -55,11 +55,11 @@ const credentialBlocks: CredentialBlock[] = [
         textLabel: "SIIC, IIT Kanpur",
       },
       {
-        id: "nsrcel",
-        alt: "NSRCEL, IIM Bangalore",
+        id: "iif-iiit-allahabad",
+        alt: "IIF, IIIT Allahabad",
         entity: "lyfshilp",
-        src: `${INCUB_ASSET}/nsrcel.webp`,
-        textLabel: "NSRCEL, IIM Bangalore",
+        src: `${INCUB_ASSET}/iiit-allahabad.jpeg`,
+        textLabel: "IIF, IIIT Allahabad",
       },
       {
         id: "irma",

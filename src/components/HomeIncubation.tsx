@@ -8,11 +8,11 @@ type EntityHolder = "lyfshilp" | "agility";
 
 const LOGOS = [
   {
-    id: "iif-iiit-allahabad",
-    alt: "IIF, IIIT Allahabad",
+    id: "nsrcel",
+    alt: "NSRCEL, IIM Bangalore",
     entity: "lyfshilp" as const,
-    src: `${INCUB_ASSET}/iiit-allahabad.jpeg`,
-    textLabel: "IIF, IIIT Allahabad",
+    src: `${INCUB_ASSET}/nsrcel.webp`,
+    textLabel: "NSRCEL, IIM Bangalore",
   },
   {
     id: "siic-iit-kanpur",
@@ -22,11 +22,11 @@ const LOGOS = [
     textLabel: "SIIC, IIT Kanpur",
   },
   {
-    id: "nsrcel",
-    alt: "NSRCEL, IIM Bangalore",
+    id: "iif-iiit-allahabad",
+    alt: "IIF, IIIT Allahabad",
     entity: "lyfshilp" as const,
-    src: `${INCUB_ASSET}/nsrcel.webp`,
-    textLabel: "NSRCEL, IIM Bangalore",
+    src: `${INCUB_ASSET}/iiit-allahabad.jpeg`,
+    textLabel: "IIF, IIIT Allahabad",
   },
   {
     id: "irma",
@@ -80,8 +80,8 @@ export default function HomeIncubation() {
         <Reveal delay={60}>
           <p className="mt-3 max-w-[62ch] text-[14px] leading-relaxed text-neutral-600 sm:text-[15px] sm:leading-[1.7]">
             Agility AI, together with its parent company Lyfshilp Academy, is
-            incubated at leading institutions, including IIF (IIIT Allahabad),
-            SIIC (IIT Kanpur), NSRCEL (IIM Bangalore) and IRMA iSEED Foundation.
+            incubated at leading institutions, including NSRCEL (IIM Bangalore),
+            SIIC (IIT Kanpur), IIF (IIIT Allahabad) and IRMA iSEED Foundation.
           </p>
         </Reveal>
 
