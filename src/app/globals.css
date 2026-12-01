@@ -1802,6 +1802,8 @@ html.lenis body {
     background-clip: unset;
   }
 
+  .clients-marquee-ltr,
+  .clients-marquee-rtl,
   .clients-marquee-track {
     animation: none !important;
     transform: none !important;
@@ -1826,12 +1828,18 @@ html.lenis body {
   }
 }
 
-.clients-marquee-track {
+.clients-marquee-ltr {
   animation: clients-marquee-ltr 48s linear infinite;
   will-change: transform;
 }
 
-.clients-marquee:hover .clients-marquee-track {
+.clients-marquee-rtl {
+  animation: clients-marquee-rtl 48s linear infinite;
+  will-change: transform;
+}
+
+.clients-marquee:hover .clients-marquee-ltr,
+.clients-marquee:hover .clients-marquee-rtl {
   animation-play-state: paused;
 }
 

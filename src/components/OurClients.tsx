@@ -143,9 +143,11 @@ function ClientCard({ client }: { client: Client }) {
 
 function MarqueeRow({
   clients,
+  direction,
   duration = "42s",
 }: {
   clients: Client[];
+  direction: "ltr" | "rtl";
   duration?: string;
 }) {
   const loop = [...clients, ...clients, ...clients, ...clients];
@@ -153,7 +155,12 @@ function MarqueeRow({
   return (
     <div className="clients-marquee relative overflow-hidden" aria-hidden="true">
       <div
-        className="clients-marquee-track flex w-max gap-3 sm:gap-4"
+        className={[
+          "flex w-max gap-3 sm:gap-4",
+          direction === "ltr"
+            ? "clients-marquee-ltr"
+            : "clients-marquee-rtl",
+        ].join(" ")}
         style={{ animationDuration: duration }}
       >
         {loop.map((client, index) => (
@@ -239,8 +246,8 @@ export default function OurClients() {
           className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-[#f7f3ff] to-transparent sm:w-16"
         />
 
-        <MarqueeRow clients={ROW_A} duration="48s" />
-        <MarqueeRow clients={ROW_B} duration="40s" />
+        <MarqueeRow clients={ROW_A} direction="ltr" duration="48s" />
+        <MarqueeRow clients={ROW_B} direction="rtl" duration="40s" />
       </div>
     </section>
   );
