@@ -36,9 +36,8 @@ const credentialBlocks: CredentialBlock[] = [
     headline: "Incubated by leading institutions.",
     description:
       "Incubated at NSRCEL (IIM Bangalore) under Women Startup Program, SIIC (IIT Kanpur), IIF (IIIT Allahabad), and IRMA ISEED Foundation.",
-    photo: `${ASSET}/photos/01_incubation.jpg`,
-    photoAlt: "IIIT Allahabad campus entrance",
-    photoObjectPosition: "object-[38%_center]",
+    photo: "/assets/ai_programmes/nsrcel.jpeg",
+    photoAlt: "Incubation partners: IIIT Allahabad, IIT Kanpur, IRMA Anand, and IIM Bangalore (NSRCEL)",
     logos: [
       {
         id: "nsrcel",
